@@ -24,39 +24,39 @@ O público-alvo é composto por lojistas, marcas de roupas, donos de delivery e 
 ### Funcionalidades Obrigatórias
 
 * **MUST-01 // Cadastro e autenticação de alientes**
-  * *História:* Criar uma conta com e-mail e senha para salvar meus dados e consultar meus pedidos futuros.
-  * *Critérios de Aceitação:*
+* *História:* Como visitante, eu quero criar uma conta com e-mail e senha para salvar meus dados e consultar meus pedidos futuros.*
+* *Critérios de Aceitação:*
     * Validação de formato de e-mail e força de senha no lado do cliente.
     * Feedback visual de erro abaixo do campo correspondente.
     * Redirecionamento automático para a rota `/home` após o sucesso.
 
 * **MUST-02 // Simulador interativo e escolha de modelo**
-  * *História:* Selecionar o modelo da sacola (boca de palhaço ou papel) e o tipo de alça para iniciar a customização.
-  * *Critérios de Aceitação:*
+* *História:* Como cliente logado, eu quero selecionar o modelo da sacola (boca de palhaço ou papel) e o tipo de alça para iniciar a customização.
+* *Critérios de Aceitação:*
     * Opção de escolha de alça só se torna visível se o modelo selecionado for "Papel".
     * Atualização imediata dos parâmetros estruturais no estado da aplicação.
 
 * **MUST-03 // Customização de cores e upload de logotipo**
-  * *História:* Escolher as cores da sacola, da logo e fazer o upload da imagem da minha marca.
-  * *Critérios de Aceitação:*
+* *História:* Como cliente logado, eu quero escolher as cores da sacola, da logo e fazer o upload da imagem da minha marca.
+* *Critérios de Aceitação:*
     * Limitação de upload para arquivos válidos (PNG/JPEG) com tamanho máximo de 5MB.
     * Aplicação imediata das cores selecionadas na paleta como fundo do esboço da sacola.
 
 * **MUST-04 // Visualização do esboço e geração de orçamento**
-  * *História:* Visualizar uma prévia gráfica em tempo real e o valor do orçamento baseado nas minhas escolhas.
-  * *Critérios de Aceitação:*
+* *História:* Como cliente logado, eu quero visualizar uma prévia gráfica em tempo real e o valor do orçamento baseado nas minhas escolhas.
+* *Critérios de Aceitação:*
     * Renderização de um modelo 2D centralizado com a sobreposição da logo sobre o fundo colorido.
     * Cálculo automático do valor total do lote em função da quantidade e do modelo, sem recarga de página.
 
 * **MUST-05 // Fechamento de pedido e pagamento via QRCode**
-  * *História:* Finalizar o pedido e visualizar o QRCode do Pix para efetuar o pagamento.
-  * *Critérios de Aceitação:*
+* *História:* Como cliente logado, eu quero finalizar o meu pedido e visualizar o QRCode do Pix para efetuar o pagamento.
+* *Critérios de Aceitação:*
     * Exibição de tela de resumo com todas as especificações técnicas, quantidade e valor final.
     * Apresentação de modal contendo o QRCode e o botão "Copiar Código Pix".
 
 * **MUST-06 // Painel de acompanhamento e agendamento**
-  * *História:* Acessar uma área de pedidos cadastrados para acompanhar o status e a data agendada.
-  * *Critérios de Aceitação:*
+* *História:* Como cliente logado, eu quero acessar uma área de pedidos cadastrados para acompanhar o status e a data agendada.
+* *Critérios de Aceitação:*
     * Listagem em formato de cards de todos os orçamentos e pedidos efetuados.
     * Exibição clara do status (Pendente, Pago, Em Produção, Agendado) e data prevista.
 
