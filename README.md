@@ -82,8 +82,7 @@ O público-alvo é composto por lojistas, marcas de roupas, donos de delivery e 
 
 ## 4. Mapa do Site
 
-/ 
-# Landing Page
+/ Landing Page
 ├── /login
 ├── /cadastro
 ├── /simulador
