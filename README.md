@@ -23,38 +23,38 @@ O público-alvo é composto por lojistas, marcas de roupas, donos de delivery e 
 
 ### Funcionalidades Obrigatórias
 
-* **MUST-01 // Cadastro e Autenticação de Clientes**
+* **MUST-01 // Cadastro e autenticação de alientes**
   * *História:* Criar uma conta com e-mail e senha para salvar meus dados e consultar meus pedidos futuros.
   * *Critérios de Aceitação:*
     * Validação de formato de e-mail e força de senha no lado do cliente.
     * Feedback visual de erro abaixo do campo correspondente.
     * Redirecionamento automático para a rota `/home` após o sucesso.
 
-* **MUST-02 // Simulador Interativo e Escolha de Modelo**
+* **MUST-02 // Simulador interativo e escolha de modelo**
   * *História:* Selecionar o modelo da sacola (boca de palhaço ou papel) e o tipo de alça para iniciar a customização.
   * *Critérios de Aceitação:*
     * Opção de escolha de alça só se torna visível se o modelo selecionado for "Papel".
     * Atualização imediata dos parâmetros estruturais no estado da aplicação.
 
-* **MUST-03 // Customização de Cores e Upload de Logotipo**
+* **MUST-03 // Customização de cores e upload de logotipo**
   * *História:* Escolher as cores da sacola, da logo e fazer o upload da imagem da minha marca.
   * *Critérios de Aceitação:*
     * Limitação de upload para arquivos válidos (PNG/JPEG) com tamanho máximo de 5MB.
     * Aplicação imediata das cores selecionadas na paleta como fundo do esboço da sacola.
 
-* **MUST-04 // Visualização do Esboço e Geração de Orçamento**
+* **MUST-04 // Visualização do esboço e geração de orçamento**
   * *História:* Visualizar uma prévia gráfica em tempo real e o valor do orçamento baseado nas minhas escolhas.
   * *Critérios de Aceitação:*
     * Renderização de um modelo 2D centralizado com a sobreposição da logo sobre o fundo colorido.
     * Cálculo automático do valor total do lote em função da quantidade e do modelo, sem recarga de página.
 
-* **MUST-05 // Fechamento de Pedido e Pagamento via QRCode**
+* **MUST-05 // Fechamento de pedido e pagamento via QRCode**
   * *História:* Finalizar o pedido e visualizar o QRCode do Pix para efetuar o pagamento.
   * *Critérios de Aceitação:*
     * Exibição de tela de resumo com todas as especificações técnicas, quantidade e valor final.
     * Apresentação de modal contendo o QRCode e o botão "Copiar Código Pix".
 
-* **MUST-06 // Painel de Acompanhamento e Agendamento**
+* **MUST-06 // Painel de acompanhamento e agendamento**
   * *História:* Acessar uma área de pedidos cadastrados para acompanhar o status e a data agendada.
   * *Critérios de Aceitação:*
     * Listagem em formato de cards de todos os orçamentos e pedidos efetuados.
@@ -62,19 +62,19 @@ O público-alvo é composto por lojistas, marcas de roupas, donos de delivery e 
 
 ### Funcionalidades Desejáveis (NICE HAVE)
 
-* **NICE-01 // Sistema de Alternância de Tema (Dark Mode)**
+* **NICE-01 // Sistema de alternância de tema (Dark Mode)**
   * *História:* Como usuário da plataforma, alternar entre os temas claro e escuro para melhorar o conforto visual.
   * *Critérios de Aceitação:*
     * Persistência do tema escolhido no `localStorage`.
     * Mudança instantânea das variáveis globais de estilo sem quebra de contraste.
 
-* **NICE-02 // Seção Expandida de Portfólio**
+* **NICE-02 // Seção expandida de portfólio**
   * *História:* Como visitante ou cliente, visualizar uma galeria de trabalhos já realizados pela empresa para avaliar a qualidade real.
   * *Critérios de Aceitação:*
     * Filtros por categoria de material (Papel / Plástico) na tela de exibição.
     * Efeito de zoom ou abertura em modal ao clicar na imagem do produto real.
 
-* **NICE-03 // Área de Avaliações e Depoimentos**
+* **NICE-03 // Área de avaliações e depoimentos**
   * *História:* Como cliente que já concluiu uma compra, deixar uma nota em estrelas e um comentário.
   * *Critérios de Aceitação:*
     * Habilitação do formulário estritamente para pedidos com status "Entregue".
